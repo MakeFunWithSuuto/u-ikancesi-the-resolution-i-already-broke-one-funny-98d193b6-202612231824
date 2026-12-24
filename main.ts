@@ -1,9 +1,9 @@
 // Writes one line to /output/entry.txt: a New Year's resolution already broken, and how.
 import { writeFileSync } from "node:fs";
 
-// The last word is the turn: the good news comes from the one place a non-snooper cannot see.
+// The turn comes last and goes one step past the usual diary: the good news is from notes nobody should reach.
 const confession =
-  "My resolution was to stop snooping. It's going great, according to my boyfriend's diary.";
+  "My resolution was to stop snooping. It's going great, according to my boyfriend's therapist's notes.";
 
 // The gate takes 1 to 160 characters that are not only white space.
 const characters = [...confession].length;
