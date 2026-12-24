@@ -1,4 +1,4 @@
-# Proof of Life: a broken resolution in one line
+# Going Great, Says His Diary: a broken resolution in one line
 
 [![make.fun](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
 [![Rank](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/MakeFunWithSuuto/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6-202612231824/rank.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6)
